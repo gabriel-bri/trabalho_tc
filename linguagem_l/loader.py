@@ -48,6 +48,7 @@ def interpretar_comando(comando: str) -> tuple[TipoInstrucao, str, str | None]:
     """
     Descobre qual dos três comandos é, qual a variável e se for o desvio, qual o rótulo de destino.
 
+    A ideia é dizer o seguinte:
     "IF X != 0 GOTO A" -> (DESVIO, "X1", "A1")
     "Y <- Y + 1"       -> (INCREMENTO, "Y", None)
     "Z2 <- Z2 - 1"     -> (DECREMENTO, "Z2", None)
