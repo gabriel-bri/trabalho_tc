@@ -1,3 +1,15 @@
+# Executar um programa
+
+Uso: `./main.py [-h] [-v] programa [X ...]`
+
+```bash
+./main.py soma 10 100
+./main.py -v soma 10 100
+```
+
+Sem `-v`, a execucao imprime somente o valor final de `Y`.
+
+
 # Ambiente Python com uv
 
 Este projeto utiliza o gerenciador `uv` para instalar o Python, criar o ambiente virtual e gerenciar as dependencias.
