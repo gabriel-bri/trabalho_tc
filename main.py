@@ -21,7 +21,7 @@ def main() -> None:
         parser.error(f"programa não encontrado: {caminho}")
 
     programa: Programa = load_program(str(caminho))
-    print_snapshot = snapshot() if argumentos.verbose else None
+    print_snapshot = snapshot(programa) if argumentos.verbose else None
 
     try:
         resultado = run(programa, argumentos.entradas, print_snapshot)
